@@ -1,0 +1,13 @@
+{
+ "B_train_labels": {
+  "air blockage": 354,
+  "air leakage": 327,
+  "normal": 324,
+  "diverted flow": 115
+ },
+ "B_test_labels": {
+  "diverted flow": 340,
+  "normal": 137
+ },
+ "A_split_note": "per class 70/30 in file order, no gap"
+}

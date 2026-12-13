@@ -1,0 +1,13 @@
+data/*
+!data/README.md
+results/
+results_R2/cache/
+results_R2/ckpt/
+results_R2/models/
+*.npz
+*.pt
+*.pth
+__pycache__/
+*.pyc
+*.tmp
+.venv/

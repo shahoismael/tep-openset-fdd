@@ -1,0 +1,7 @@
+fault,detected_frac(score>=thr),n_windows
+16,0.338,1550
+17,0.996,1550
+18,0.974,1550
+16-18 pooled,0.769,4650
+known faults (FDR),0.902,26350
+normal (FAR),0.059,1850

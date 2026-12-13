@@ -1,0 +1,36 @@
+{
+ "published_windows": 1615,
+ "clean_windows": 1601,
+ "published_train_test": [
+  1129,
+  486
+ ],
+ "window": 50,
+ "stride": 25,
+ "overlap_samples_between_neighbours": 25,
+ "published_boundary_overlap": "last train / first test window share 25 samples per class",
+ "variables": [
+  "AirIn",
+  "Air.T",
+  "Air.P",
+  "WaterIn",
+  "Water.T",
+  "Water.Density",
+  "Mixture.zone.P",
+  "riser.outlet.P",
+  "P.topsep",
+  "FR.topsep.gas",
+  "FR.topsep.liquid",
+  "P_3phase",
+  "Air.Valve",
+  "Water.level",
+  "Water.coalescer",
+  "Water.level.valve",
+  "water.tank.level"
+ ],
+ "normal_windows": 471,
+ "normal_windows_straddling_gap": 11,
+ "fault_windows": 1144,
+ "fault_windows_straddling_gap": 8,
+ "fault_windows_mixing_two_fault_types": 4
+}

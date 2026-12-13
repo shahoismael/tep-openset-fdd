@@ -1,0 +1,11 @@
+group,arch,W,normal_FAR,pre_onset_FAR,null_delay
+ablation,cnn,50,0.051,0.054,589.367
+baselines,bilstm,50,0.056,0.054,204.24
+baselines,dcnn,50,0.05,0.016,618.27
+fixes,cnn,50,0.046,0.041,514.707
+main,cnn,50,0.068,0.074,560.58
+window,cnn,25,0.526,0.52,0.0
+window,cnn,100,0.529,0.539,2.9
+window_aligned,cnn,25,0.077,0.061,271.5
+window_aligned,cnn,50,0.065,0.059,445.0
+window_aligned,cnn,100,0.037,0.024,754.367

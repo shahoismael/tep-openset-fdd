@@ -1,0 +1,9 @@
+{
+ "accuracy": 0.9853249475890985,
+ "macro_f1": 0.9822700119474312,
+ "AUROC": 0.9876127093173036,
+ "n_train": 1120,
+ "n_test": 477,
+ "protocol": "B_clean_purged",
+ "seed": 2024
+}

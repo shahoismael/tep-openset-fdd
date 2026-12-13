@@ -1,0 +1,6 @@
+,AUROC,AUROC,AUROC,accuracy,accuracy,accuracy,macro_f1,macro_f1,macro_f1
+,mean,std,count,mean,std,count,mean,std,count
+family,,,,,,,,,
+A_published,0.9866,0.0069,5,0.9523,0.0282,5,0.9446,0.0316,5
+B_clean_purged,0.983,0.0078,5,0.9505,0.0372,5,0.9426,0.0412,5
+C_LODO,0.5145,0.1572,6,0.34,0.1804,6,0.2782,0.068,6

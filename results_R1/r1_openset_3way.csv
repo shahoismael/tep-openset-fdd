@@ -1,0 +1,10 @@
+score,negatives,AUROC,TPR@FPR5%,n_unknown,n_negative
+Mahalanobis,(i) vs known faults,0.808,0.642,4650,26350
+Mahalanobis,(ii) vs normal,0.981,0.932,4650,1850
+Mahalanobis,(iii) vs all known,0.82,0.643,4650,28200
+Energy,(i) vs known faults,0.375,0.307,4650,26350
+Energy,(ii) vs normal,0.323,0.263,4650,1850
+Energy,(iii) vs all known,0.371,0.3,4650,28200
+Entropy,(i) vs known faults,0.655,0.191,4650,26350
+Entropy,(ii) vs normal,0.197,0.111,4650,1850
+Entropy,(iii) vs all known,0.625,0.164,4650,28200

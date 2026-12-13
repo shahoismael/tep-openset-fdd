@@ -1,0 +1,9 @@
+{
+ "accuracy": 0.25,
+ "macro_f1": 0.2408941727295678,
+ "AUROC": 0.6669573186465109,
+ "n_train": 761,
+ "n_test": 840,
+ "protocol": "C_LODO_Testday3_merged.csv",
+ "seed": 7
+}

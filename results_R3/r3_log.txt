@@ -1,0 +1,19 @@
+[23:31:59] inventory: {'published_windows': 1615, 'clean_windows': 1601, 'published_train_test': [1129, 486], 'window': 50, 'stride': 25, 'overlap_samples_between_neighbours': 25, 'published_boundary_overlap': 'last train / first test window share 25 samples per class', 'variables': ['AirIn', 'Air.T', 'Air.P', 'WaterIn', 'Water.T', 'Water.Density', 'Mixture.zone.P', 'riser.outlet.P', 'P.topsep', 'FR.topsep.gas', 'FR.topsep.liquid', 'P_3phase', 'Air.Valve', 'Water.level', 'Water.coalescer', 'Water.level.valve', 'water.tank.level'], 'normal_windows': 471, 'normal_windows_straddling_gap': 11, 'fault_windows': 1144, 'fault_windows_straddling_gap': 8, 'fault_windows_mixing_two_fault_types': 4}
+[23:31:59] labels per split: {'B_train_labels': {'air blockage': 354, 'air leakage': 327, 'normal': 324, 'diverted flow': 115}, 'B_test_labels': {'diverted flow': 340, 'normal': 137}, 'A_split_note': 'per class 70/30 in file order, no gap'}
+[23:32:15] A_published s42: AUROC 0.994 acc 0.938 (16s)
+[23:32:25] A_published s7: AUROC 0.979 acc 0.947 (10s)
+[23:32:36] A_published s123: AUROC 0.992 acc 0.977 (10s)
+[23:32:46] A_published s2024: AUROC 0.989 acc 0.984 (10s)
+[23:32:56] A_published s2025: AUROC 0.979 acc 0.916 (10s)
+[23:33:07] B_clean_purged s42: AUROC 0.987 acc 0.966 (10s)
+[23:33:17] B_clean_purged s7: AUROC 0.969 acc 0.889 (10s)
+[23:33:25] B_clean_purged s123: AUROC 0.987 acc 0.966 (8s)
+[23:33:35] B_clean_purged s2024: AUROC 0.988 acc 0.985 (10s)
+[23:33:45] B_clean_purged s2025: AUROC 0.984 acc 0.945 (10s)
+[23:33:54] C_LODO_Testday2_merged.csv s42: AUROC 0.403 acc 0.248 (9s)
+[23:34:04] C_LODO_Testday2_merged.csv s7: AUROC 0.327 acc 0.705 (9s)
+[23:34:14] C_LODO_Testday2_merged.csv s123: AUROC 0.391 acc 0.316 (10s)
+[23:34:20] C_LODO_Testday3_merged.csv s42: AUROC 0.626 acc 0.264 (7s)
+[23:34:25] C_LODO_Testday3_merged.csv s7: AUROC 0.667 acc 0.250 (5s)
+[23:34:32] C_LODO_Testday3_merged.csv s123: AUROC 0.672 acc 0.257 (7s)
+[23:34:32] R3 done

@@ -1,0 +1,8 @@
+file,label,windows
+Testday2_merged.csv,air blockage,354
+Testday2_merged.csv,air leakage,111
+Testday2_merged.csv,normal,26
+Testday3_merged.csv,air leakage,216
+Testday3_merged.csv,diverted flow,457
+Testday3_merged.csv,normal,167
+Testday4_merged.csv,normal,270

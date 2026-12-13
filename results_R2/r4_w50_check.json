@@ -1,0 +1,58 @@
+{
+ "y_train": {
+  "processed_n": 32215,
+  "rebuild_n": 32215,
+  "identical": true
+ },
+ "y_val": {
+  "processed_n": 5685,
+  "rebuild_n": 5685,
+  "identical": true
+ },
+ "y_test": {
+  "processed_n": 32850,
+  "rebuild_n": 32850,
+  "identical": true
+ },
+ "X_train": {
+  "shape": [
+   32215,
+   50,
+   52
+  ],
+  "max_abs_diff": 0.0,
+  "identical": true
+ },
+ "X_val": {
+  "shape": [
+   5685,
+   50,
+   52
+  ],
+  "max_abs_diff": 0.0,
+  "identical": true
+ },
+ "X_test": {
+  "shape": [
+   32850,
+   50,
+   52
+  ],
+  "max_abs_diff": 0.0,
+  "identical": true
+ },
+ "mean": {
+  "max_abs_diff": 0.0
+ },
+ "std": {
+  "max_abs_diff": 0.0
+ },
+ "test_meta_identical": true,
+ "rebuild_normal_vs_fault3_top_vars": {
+  "36": 0.030556678771972656,
+  "20": 0.02041444182395935,
+  "40": 0.01486152783036232,
+  "17": 0.010284245014190674,
+  "49": 0.007514238357543945
+ }
+}
