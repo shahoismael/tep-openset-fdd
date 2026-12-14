@@ -1,5 +1,10 @@
 # tep-openset-fdd
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162705.svg)](https://doi.org/10.5281/zenodo.25162705)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C.svg)](https://pytorch.org/)
+
 Code and results for a 1-D CNN fault-diagnosis study on the extended Tennessee Eastman Process (TEP) dataset. The model is compact (37k parameters). The repository covers:
 
 - fault classification on 18 known classes;
@@ -72,6 +77,12 @@ The main summary is `results_R2/summary_all.csv`. Paired tests are in `summary_p
 - **Windows:** W = 50 with stride 25, 52 variables.
 - **Phase-aligned windows** (window-length study): window starts are multiples of 10, which removes the analyser sample-and-hold artefact.
 - **Detection threshold:** 95th percentile of validation normal scores.
+
+## Citation
+
+If you use this code, please cite:
+
+Hassen, S. I. (2026). *Fault Diagnosis for the Tennessee Eastman Process: False-Alarm-Controlled Detection and Rejection of Unknown Faults (Code and Results, v1.0.0)*. Zenodo. https://doi.org/10.5281/zenodo.25162705
 
 ## Author
 
