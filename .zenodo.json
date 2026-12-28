@@ -1,0 +1,27 @@
+{
+  "title": "Fault Diagnosis for the Tennessee Eastman Process: False-Alarm-Controlled Detection and Rejection of Unknown Faults (Code and Results)",
+  "description": "<p>Code, results and figures for a compact 1-D CNN that classifies faults in the Tennessee Eastman Process, detects faults at a set false-alarm rate and rejects faults not seen in training. The release includes five-seed results, streaming detection delay, calibration and sensor-drift tests, conformal coverage, comparisons with recent and classic baselines, and a PRONTO case study.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Hassen, Shaho Ismael",
+      "affiliation": "Salahaddin University-Erbil",
+      "orcid": "0000-0002-6403-7748"
+    }
+  ],
+  "keywords": [
+    "fault diagnosis",
+    "fault detection",
+    "Tennessee Eastman Process",
+    "open-set recognition",
+    "unknown fault rejection",
+    "false alarm rate",
+    "1-D convolutional neural network",
+    "process monitoring",
+    "deep learning",
+    "PRONTO benchmark"
+  ]
+}
